@@ -13,8 +13,8 @@ paginate = 10
   ShowCodeCopyButtons = true
 
 [params.homeInfoParams]
-  Title = "Hi"
-  Content = "Welcome to my blog."
+  Title = "Hey, I'm Alex"
+  Content = "Physician turned software engineer. I'm keen in building clinical AI systems."
 
 [[params.socialIcons]]
   name = "github"
