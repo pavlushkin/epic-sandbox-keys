@@ -1,0 +1,21 @@
+baseURL = "https://pavlushkin.github.io/"
+languageCode = "en-us"
+title = "Alex Pavlushkin"
+theme = "PaperMod"
+paginate = 10
+
+[params]
+  author = "Alex Pavlushkin"
+  description = "Personal blog"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+
+[params.homeInfoParams]
+  Title = "Hi"
+  Content = "Welcome to my blog."
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/pavlushkin"
